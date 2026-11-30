@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Md Tamim Hasan | CSE student, web developer</title>
+<meta name="description" content="Portfolio of Md Tamim Hasan, a CSE student building full-stack web apps and looking for web development and AI/ML internships.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#EEF2F7; --surface:#FFFFFF; --ink:#14213D; --muted:#4B5A78; --line:#CBD5E4; --accent:#0F766E; --accent-ink:#FFFFFF;
+  --display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --body:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0E1626; --surface:#16223A; --ink:#E7EDF8; --muted:#A3B1CC; --line:#2A3A5A; --accent:#5EEAD4; --accent-ink:#0E1626; color-scheme:dark;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--body);
+  padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:2px}
+main{max-width:52rem;margin:0 auto;padding:0 1.5rem}
+header.hero{padding:clamp(3rem,10vw,7rem) 0 3rem}
+h1{font:700 clamp(2.75rem,10vw,5.5rem)/0.98 var(--display);letter-spacing:-0.03em;margin:0 0 1.5rem}
+.lede{font-size:1.25rem;max-width:34rem;margin:0 0 1.75rem;color:var(--muted)}
+.lede strong{color:var(--ink);font-weight:500}
+.links{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{display:inline-block;padding:.65rem 1.1rem;border:1.5px solid var(--ink);border-radius:6px;color:var(--ink);text-decoration:none;font-weight:500}
+.btn:hover{background:var(--ink);color:var(--bg)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn.primary:hover{filter:brightness(1.08);background:var(--accent);color:var(--accent-ink)}
+section{padding:2.5rem 0;border-top:1.5px solid var(--line)}
+h2{font:700 1.75rem/1.2 var(--display);letter-spacing:-0.01em;margin:0 0 1.5rem}
+.project{display:grid;grid-template-columns:minmax(0,1fr);gap:.35rem;padding:1.5rem 0;border-bottom:1px solid var(--line)}
+.project:first-of-type{padding-top:0}
+.project:last-of-type{border-bottom:0;padding-bottom:0}
+.project h3{font:700 1.35rem/1.25 var(--display);margin:0}
+.project p{margin:0;max-width:40rem}
+.stack{color:var(--muted);font-size:.95rem}
+.note{font-size:.95rem;color:var(--muted);border-left:3px solid var(--accent);padding-left:.75rem;margin-top:.5rem !important}
+.project .more{margin-top:.5rem}
+dl{margin:0;display:grid;grid-template-columns:minmax(0,9rem) minmax(0,1fr);gap:.75rem 1.25rem}
+dt{font-weight:500}
+dd{margin:0;color:var(--muted)}
+.edu{margin:0}
+.edu strong{font-weight:500}
+footer{padding:2rem 0 3rem;color:var(--muted);font-size:.95rem;border-top:1.5px solid var(--line)}
+@media (max-width:34rem){dl{grid-template-columns:1fr;gap:.1rem}dd{margin-bottom:.6rem}}
+@media print{.btn{border:0;padding:0}}
+</style>
+</head>
+<body>
+<main>
+  <header class="hero">
+    <h1>Md Tamim Hasan</h1>
+    <p class="lede">CSE student in my 12th semester. I build <strong>full-stack web apps</strong> and I’m looking for an internship in <strong>web development or AI/ML</strong>.</p>
+    <div class="links">
+      <a class="btn primary" href="mailto:hasanmdtamim733@gmail.com">Email me</a>
+      <a class="btn" href="https://github.com/TamimHasan01">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/md-tamim-hasan-790194451/">LinkedIn</a>
+    </div>
+  </header>
+
+  <section id="projects" aria-labelledby="projects-h">
+    <h2 id="projects-h">Projects</h2>
+
+    <article class="project">
+      <h3>Smart-Medi-Assist</h3>
+      <p>A health companion with a symptom checker, medicine reminders, appointments, vitals tracking and emergency help. The app is split into three services: an Angular frontend, a Spring Boot backend and a Python service.</p>
+      <p class="stack">Angular, TypeScript, Java, Spring Boot, Python</p>
+      <p class="note">It gives general health information only. It is not a medical device and does not replace a doctor.</p>
+      <p class="more"><a href="https://github.com/TamimHasan01/Smart-Medi-Assist">View code on GitHub</a></p>
+    </article>
+
+    <article class="project">
+      <h3>NYC Bus Big Data Analysis</h3>
+      <p>A PySpark medallion lakehouse pipeline (bronze, silver, gold) over 11.7 million MTA bus records from 2023 and 2024. Weekday service peaks on Tuesday at 7 AM with about 10.6 times the bus trips of the quietest hour. Buses average 7.3 mph at 3 PM against 11.9 mph at 3 AM, a 38.7% slowdown. PCA and K-Means group the segment-hours into 3 operating regimes, and 0.52% are flagged as anomalies.</p>
+      <p class="stack">Python, PySpark, Spark MLlib, Parquet, pandas, Matplotlib</p>
+      <p class="note">Built for my CSE 4460 Big Data course. Data comes from the MTA open data portal, and 92.86% of records survived cleaning.</p>
+      <p class="more"><a href="https://github.com/TamimHasan01/NYC-MTA-Bus-Analytics">View notebook on GitHub</a></p>
+    </article>
+
+    <article class="project">
+      <h3>Relief Management System</h3>
+      <p>A disaster relief management system built with PHP.</p>
+      <p class="stack">PHP</p>
+      <p class="more"><a href="https://github.com/TamimHasan01/Relief-Management">View code on GitHub</a></p>
+    </article>
+
+    <article class="project">
+      <h3>FinTrack Dashboard</h3>
+      <p>A finance dashboard for keeping an eye on money in and out.</p>
+      <p class="stack">HTML, CSS</p>
+      <p class="more"><a href="https://github.com/TamimHasan01/fintrack-dashboard">View code on GitHub</a></p>
+    </article>
+
+    <article class="project">
+      <h3>TechGear E-commerce</h3>
+      <p>A responsive online storefront for tech products with live search, category filtering and sorting. The shopping cart is saved in the browser, so it survives a page reload.</p>
+      <p class="stack">HTML, Tailwind CSS, JavaScript</p>
+      <p class="more"><a href="https://github.com/TamimHasan01/techgear-ecommerce">View code on GitHub</a></p>
+    </article>
+  </section>
+
+  <section id="skills" aria-labelledby="skills-h">
+    <h2 id="skills-h">Skills</h2>
+    <dl>
+      <dt>Languages</dt><dd>Python, Java, C++, JavaScript, TypeScript, PHP, HTML, CSS</dd>
+      <dt>Frontend</dt><dd>Angular, Tailwind CSS</dd>
+      <dt>Backend</dt><dd>Spring Boot, REST APIs</dd>
+      <dt>Data and ML</dt><dd>PySpark, Spark MLlib, pandas, PCA, K-Means, Matplotlib</dd>
+      <dt>Tools</dt><dd>Git, GitHub</dd>
+      <dt>Looking for</dt><dd>Internships in web development and AI/ML</dd>
+    </dl>
+  </section>
+
+  <section id="education" aria-labelledby="edu-h">
+    <h2 id="edu-h">Education</h2>
+    <p class="edu"><strong>B.Sc. in Computer Science and Engineering</strong><br>ULAB, currently in the 12th semester</p>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-h">
+    <h2 id="contact-h">Contact</h2>
+    <p>The quickest way to reach me is email: <a href="mailto:hasanmdtamim733@gmail.com">hasanmdtamim733@gmail.com</a>. You can also find me on <a href="https://www.linkedin.com/in/md-tamim-hasan-790194451/">LinkedIn</a>.</p>
+  </section>
+
+  <footer>© 2026 Md Tamim Hasan</footer>
+</main>
+</body>
+</html>
